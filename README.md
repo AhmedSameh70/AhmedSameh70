@@ -43,6 +43,8 @@ My goal is simple: write clean code, build reliable apps, and grow into a mobile
 
 📧 37meds3meh@gmail.com
 
+📄 [Download my CV](ahmed-sameh-cv.pdf)
+
 ### 💻 Tech Stack
 
 ![Flutter](https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase,git,github,githubactions,vscode,figma)
