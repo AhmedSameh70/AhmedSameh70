@@ -39,6 +39,7 @@ My goal is simple: write clean code, build reliable apps, and grow into a mobile
 ### 🤝 Connect
 
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/AhmedSameh70)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ahmed-sameh-dev/)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:37meds3meh@gmail.com)
 
 📧 37meds3meh@gmail.com
